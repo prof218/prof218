@@ -86,7 +86,7 @@ I build modern web applications, scalable backend systems, and AI-powered produc
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prof218&theme=github-compact&hide_border=true&area=true&color=0D9488" alt="GitHub activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prof218&theme=github-compact&hide_border=true&area=true&color=0D9488" alt="Ronak's GitHub Activity Graph" width="100%">
 </div>
 
 ## 📫 Let's Connect
