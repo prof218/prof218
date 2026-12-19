@@ -31,7 +31,7 @@ I build modern web applications, scalable backend systems, and AI-powered produc
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind, mui" alt="Frontend skills">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" alt="Frontend skills">
 </p>
 
 ### Backend & APIs
